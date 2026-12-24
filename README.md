@@ -26,7 +26,6 @@ Prediction setup: features are calculated from days 0-90 (observation window), a
 
 ![ROC Curve](https://raw.githubusercontent.com/PrikshitSingh230/FoodFirst-Customer-Churn-Prediction/main/Images/ROC_AUC%20graph.png)
 
-These numbers come from a simulated environment: customers, orders, and churn outcomes are all synthetic. They show the model recovered patterns that exist inside the simulation, not that it would perform this well on real FoodFirst data. More on this under Limitations.
 
 <details>
 <summary>Table of Contents</summary>
@@ -114,7 +113,7 @@ A customer with strong past spending isn't automatically low risk. `avg_order_va
 
 Hyperparameter tuning caught 69 more real churners (975 vs. 906) at the cost of 63 more false alarms. In a churn problem this is usually the right trade: a missed churner is a lost customer, a false alarm is just an unnecessary retention offer. Full confusion matrices for both models are in Methodology.
 
-### 5. Luxury-tier customers show noticeably lower churn (worth confirming before treating as a finding)
+### 5. Luxury-tier customers show noticeably lower churn 
 
 ![Churn by price tier](https://github.com/PrikshitSingh230/FoodFirst-Customer-Churn-Prediction/blob/main/Images/churn_retention_by_price_tier.png)
 
